@@ -1,0 +1,13 @@
+{
+  "name": "ward-policy-language",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ward \u2014 a typed policy language with a lexer, parser, type checker, optimiser, bytecode compiler and VM.",
+  "scripts": {
+    "test": "node test/all.mjs",
+    "build": "python3 build.py",
+    "fuzz": "node test/fuzz.mjs",
+    "check": "node test/all.mjs && node test/fuzz.mjs"
+  }
+}
