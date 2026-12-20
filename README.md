@@ -2,7 +2,7 @@
 
 Syntax Summit entry. A typed domain-specific language for access-control rules, with a full pipeline: lexer → parser → type checker → optimiser → bytecode compiler → stack VM with a decision trace.
 
-Built for **Syntax Summit 2027**. Live playground: https://ward-policy.surge.sh
+Built for **Syntax Summit 2027**. Live playground: https://engpotter1.github.io/ward-policy/
 
 
 ## Run it
